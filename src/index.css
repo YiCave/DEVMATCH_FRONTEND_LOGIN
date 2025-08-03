@@ -1,0 +1,99 @@
+/* Tailwind CSS Base Styles */
+@tailwind base;
+/* Tailwind CSS Component Styles */
+@tailwind components;
+/* Tailwind CSS Utility Styles */
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #0a0a0a;
+  color: white;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Custom animations */
+@keyframes pulse-red {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes matrix-rain {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+@keyframes binary-scroll {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+.animate-pulse-red {
+  animation: pulse-red 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-matrix-rain {
+  animation: matrix-rain 3s linear infinite;
+}
+
+.animate-binary-scroll {
+  animation: binary-scroll 4s linear infinite;
+}
+
+/* 3D effects */
+.shadow-3d {
+  box-shadow: 
+    0 10px 20px rgba(0, 0, 0, 0.3),
+    0 6px 6px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Glow effects */
+.glow-red {
+  box-shadow: 
+    0 0 20px #ef4444,
+    0 0 40px #ef4444,
+    0 0 60px #ef4444;
+}
+
+.glow-green {
+  box-shadow: 
+    0 0 20px #10b981,
+    0 0 40px #10b981,
+    0 0 60px #10b981;
+}
+
+.glow-blue {
+  box-shadow: 
+    0 0 20px #3b82f6,
+    0 0 40px #3b82f6,
+    0 0 60px #3b82f6;
+} 
